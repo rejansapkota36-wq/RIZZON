@@ -1,6 +1,3 @@
-Here’s a clean, professional **GitHub README.md** you can copy, paste, and customize. I’ve kept it simple but strong so it actually helps your profile stand out 👇
-
----
 
 # 👋 Hi, I'm Reejan Sapkota
 
